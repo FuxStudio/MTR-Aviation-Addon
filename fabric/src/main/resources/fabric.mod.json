@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "mtraviationaddon",
+	"version": "${version}",
+	"name": "MTR Aviation Addon",
+	"description": "This addon is provided to give advanced Aviation content to players through the Minecraft Transit Railway mod by jonafanho.",
+	"authors": ["Fux Studio", "Flyzar73"],
+	"contact": {
+		"homepage": "https://github.com/FuxStudio/MTR-Aviation-Addon",
+		"sources": "https://github.com/FuxStudio/MTR-Aviation-Addon",
+        "issues": "https://github.com/FuxStudio/MTR-Aviation-Addon/issues"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["fr.mtraviationaddon.fabric.MTRAviationAddonFabric"],
+		"client": ["fr.mtraviationaddon.fabric.MTRAviationAddonFabricClient"]
+	},
+	"mixins": ["mtraviationaddon.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"fabric": "*",
+		"minecraft": "${minecraft_version}",
+		"mtr": ">=4.0.0"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.discord": "https://discord.gg/485Mam2fM3"
+            },
+          "update_checker": true
+        }
+    }
+}
